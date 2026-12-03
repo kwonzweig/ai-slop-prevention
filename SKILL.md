@@ -45,4 +45,8 @@ The medium references own this skill's rules. For related work, use these skills
 
 ## Adding a habit
 
-A habit enters this skill when the owner of a deliverable names it, or when a with-skill test shows agents producing it. The entry records what a person sees, what to do instead, and the first place it was caught in the medium's reference file. The table above covers prose, code, and shared habits only. The engine or product skill that was being built does not get the rule; it points here. Push, then refresh wherever the skill is installed (company skill sources, local skill folders).
+A habit enters this skill when the owner of a deliverable names it, or when a with-skill test shows agents producing it. Write it at the scope the owner described, with the background they gave. An agent asked to record a habit erases that and keeps only the case where it was caught, with a solution forced to fit that case. The entry then says something else and ends up causing more odd behavior. Where an entry targets only one narrow case, fix it.
+
+There are two kinds of entry. One gives only the habit, the context it arises in and its cost. It is enough, and works better, where an agent who understands these can act to fit the situation. The other also says what to do instead. It belongs only where a specific solution is necessary, for example because every deliverable has to do it the same way or because the solution is hard to come up with.
+
+The entry records what a person sees and, in the medium's reference file, the first place it was caught. The table above covers prose, code, and shared habits only. The engine or product skill that was being built does not get the rule; it points here. Push, then refresh wherever the skill is installed (company skill sources, local skill folders).
