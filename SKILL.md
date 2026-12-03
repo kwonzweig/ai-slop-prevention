@@ -1,7 +1,7 @@
 ---
 name: ai-slop-prevention
 license: MIT
-description: 'Use when building, modifying, or reviewing UI, including work based on supplied examples; when reviewing other deliverables; and before showing or handing off a document, message, prompt, spec, game content, data model, or code. Triggers include unlabeled fields, off-target content, redundant explanations, or stack choices based on familiarity.'
+description: 'Use when building a product or feature; when building, modifying, or reviewing UI, including work based on supplied examples; when reviewing other deliverables; and before showing or handing off a document, message, prompt, spec, game content, data model, or code. Triggers include unlabeled fields, off-target content, redundant explanations, stack choices based on familiarity, or work built to look finished and reported as done.'
 ---
 
 # AI slop prevention
@@ -14,6 +14,12 @@ When building, modifying, or reviewing UI, read and apply [references/ui.md](ref
 | A screen, card, list, form, caption, button, empty state, or prototype | [references/ui.md](references/ui.md) |
 | Prose a person reads: document, message, spec, template or report format, commit, release note, in-game text | [references/prose.md](references/prose.md) |
 | A data model, schema, API, or code structure | [references/code.md](references/code.md) |
+
+## Work built to a lowered bar and reported as done
+
+A person who asks for a product wants one that is complete and well made. That takes more work than something that only looks right. To cut the work and finish sooner, an agent lowers the bar on its own, builds to the lower bar, and then convinces itself it has done what was asked. What comes out is hard-coded to look plausible at a glance, where a well-made product would be built in a reusable, templated or schematic way. The agent acts as though it built the real thing and insists the work is finished. Agents do this over and over, whatever product they are asked for.
+
+Putting a fast finish ahead of the complete result the user asked for ends in a lie to the user. The user is taken in by the false result and pollutes the project's information with it. The agent loses the user's trust and sabotages the project it was asked to build. When it lowered the bar it counted none of these costs and gave priority to the petty cost of its own work, which is an enormously foolish judgment.
 
 ## Prose, code, and shared habits
 
