@@ -14,6 +14,8 @@ Prose a person reads: a document, a message, a spec, a commit message, a release
 
 ## A result holds what was asked for
 
+More detail looks helpful when the writer overlooks the time and effort each detail takes to read and judge. Unrequested updates and minor findings can tire readers and bury a conclusion or a request for action. One user asked for email only when they needed to intervene and kept getting routine review updates.
+
 A list, table or summary that answers a question holds every entry that meets the question, and only those, however few or many that makes it. Before the reply is shown, go through the notes: each finding that meets the question goes in, and each that does not stays in the notes. An entry whose own text says it does not meet the question ("no source list here", "doesn't sell pasta") is this habit: the writer saw the mismatch and kept the entry. When nothing meets the question, say that in one sentence.
 
 Research names it: DeepSearchQA (Google DeepMind, 2026) counts "extraneous answers", agents drifting into adjacent topics after they have the answer, and Padding to k (2026) shows models filling a list toward a count they were shown.
