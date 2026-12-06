@@ -38,11 +38,11 @@ A field that holds a person or an agent shows its name: `Level Designer`, `Claud
 
 A record id, an internal kind, a sequence number, a foreign key: the backend and the agents need them, the person never does. A Reddit reader never sees a post id. So `T-RG-003`, `R-007`, `worker-agent` do not appear on the screen, in a caption, or in a tooltip. Show the thing by its name (`Option 1: wider angle, added signpost`, `Version 2`, the request's own words). The one exception is a value the person will type or paste somewhere else, and then it gets its own labeled row with a copy icon.
 
+Why: the Home Office design system allows "ID" only where users are shown to understand it; the implementation model (Cooper) leaking into the interface is the classic sign of a screen built from the table rather than from the task.
+
 ## Collapsed is truncated, expanded is whole
 
 A list of things written by a person (requests, messages, comments) shows each item's text truncated to one line when collapsed and in full when expanded. A separate title line exists only when someone wrote a title; it is never the first sentence copied out of the body, and the body is never repeated under a title that equals it.
-
-Why: the Home Office design system allows "ID" only where users are shown to understand it; the implementation model (Cooper) leaking into the interface is the classic sign of a screen built from the table rather than from the task.
 
 ## Basic actions are icons
 
