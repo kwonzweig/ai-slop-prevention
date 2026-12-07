@@ -30,8 +30,9 @@ When a reply or document lists things that share attributes (options, products, 
 - The thing's name links to its page in its own cell, not in a source list at the end.
 - A comparison, a recommendation, a coverage check and a trade-off are lists too when they have more than one entry.
 - Prose around the table carries only what is not a row: the conclusion, and a fact about the whole set.
+- The table has to reach the reader as a table. On a phone, the Claude mobile app showed a seven-column markdown table as a stack of cards, one per row, with every cell on its own label line: the field-by-field layout this section rules out. Which markdown tables the app keeps as tables is not known. So a comparison table in a chat reply also goes on an HTML page (an artifact) whose tables scroll sideways with the name column fixed. Check the page at 375 px wide before sending, and give the link and the conclusion in the reply.
 
-First caught: 2026-12-07. Asked to compare Baldur's Gate 3 mods for four purposes, a reply gave tables whose notes column held four or five facts per cell in sentences, kept the links in a source list at the end, and put the coverage check, the trade-off and the recommended set in bullets and paragraphs.
+First caught: 2026-12-07. Asked to compare Baldur's Gate 3 mods for four purposes, a reply gave tables whose notes column held four or five facts per cell in sentences, kept the links in a source list at the end, and put the coverage check, the trade-off and the recommended set in bullets and paragraphs. The owner called it a non-table that splits each row into fields. The redo put every list in a markdown table with one short value per cell, and his phone screenshot showed the app had turned the seven-column table into one card per mod. The comparison then went on an HTML page with real tables, checked at 375 px.
 
 ## What humanizer does not cover and this skill does
 
@@ -45,4 +46,4 @@ First caught: 2026-12-07. Asked to compare Baldur's Gate 3 mods for four purpose
 2. No tell from the list above survives.
 3. Facts that belong in fields are in fields, not in a sentence.
 4. Every entry in a list, table or summary meets the question it answers, and every finding that meets it is there.
-5. Things listed that share attributes are in a table: one row each, one short value per cell, each name linked in its cell.
+5. Things listed that share attributes are in a table: one row each, one short value per cell, each name linked in its cell. A comparison table in a chat reply is also on an HTML page that was checked at 375 px.
