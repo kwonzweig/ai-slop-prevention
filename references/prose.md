@@ -1,6 +1,6 @@
 # Prose
 
-Prose a person reads: a document, a message, a spec, a commit message, a release note, in-game text, a tooltip. The full catalogue of tells and the rewrite method live in the `humanizer` skill (Wikipedia's "Signs of AI writing", maintained by WikiProject AI Cleanup). When humanizer is installed, use it; this page is the short form for when it is not, and for what humanizer does not cover.
+Prose a person reads: a document, a message, a chat reply, a spec, a commit message, a release note, in-game text, a tooltip. The full catalogue of tells and the rewrite method live in the `humanizer` skill (Wikipedia's "Signs of AI writing", maintained by WikiProject AI Cleanup). When humanizer is installed, use it; this page is the short form for when it is not, and for what humanizer does not cover.
 
 ## The tells that justify a rewrite on one sighting
 
@@ -22,6 +22,17 @@ Research names it: DeepSearchQA (Google DeepMind, 2026) counts "extraneous answe
 
 First caught: 2026-11-11. Asked which sources agent stack research uses and which repo holds them, a reply listed a catalog snapshot with the note "no source list here". Five of five fresh runs on the same notes did the same.
 
+## A list goes in a table
+
+When a reply or document lists things that share attributes (options, products, mods, tools, sources, findings, steps with an owner and a date), the default is a table: one row per thing, one column per attribute. A reader compares the things by running down a column and takes in one thing by reading across its row. Written instead as headings, bullets or paragraphs, each item comes with its own facts in its own order, so the reader reads every block and rebuilds the table in their head. The same happens inside a table when a catch-all column ("notes", "비고", "details") holds several facts in sentences: the row no longer reads at a glance, and the noise wears the reader out. The writer saves the work of choosing fields, and the reader pays for it on every row. The owner called this irresponsible and had asked for tables before.
+
+- Each cell holds one short value. A fact worth keeping that does not fit a column gets its own column; one that only a few rows have goes in a short line under the table or stays out.
+- The thing's name links to its page in its own cell, not in a source list at the end.
+- A comparison, a recommendation, a coverage check and a trade-off are lists too when they have more than one entry.
+- Prose around the table carries only what is not a row: the conclusion, and a fact about the whole set.
+
+First caught: 2026-12-07. Asked to compare Baldur's Gate 3 mods for four purposes, a reply gave tables whose notes column held four or five facts per cell in sentences, kept the links in a source list at the end, and put the coverage check, the trade-off and the recommended set in bullets and paragraphs.
+
 ## What humanizer does not cover and this skill does
 
 - **Interface copy** is not prose. A label, a button, a tooltip, an empty state follow [ui.md](ui.md): one fact, no coaching, no explanation of the control.
@@ -34,3 +45,4 @@ First caught: 2026-11-11. Asked which sources agent stack research uses and whic
 2. No tell from the list above survives.
 3. Facts that belong in fields are in fields, not in a sentence.
 4. Every entry in a list, table or summary meets the question it answers, and every finding that meets it is there.
+5. Things listed that share attributes are in a table: one row each, one short value per cell, each name linked in its cell.
