@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ai-slop-prevention",
+  "description": "Agent skill that catches the habits generated work falls into before a person sees it.",
+  "owner": {
+    "name": "Sang Il Kwon",
+    "url": "https://github.com/kwonzweig"
+  },
+  "plugins": [
+    {
+      "name": "ai-slop-prevention",
+      "source": "./",
+      "description": "Catch the habits generated work falls into before a person sees it.",
+      "category": "productivity"
+    }
+  ]
+}

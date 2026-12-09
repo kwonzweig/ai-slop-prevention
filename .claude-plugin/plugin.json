@@ -1,0 +1,17 @@
+{
+  "name": "ai-slop-prevention",
+  "description": "Catch the habits generated work falls into before a person sees it.",
+  "author": {
+    "name": "Sang Il Kwon",
+    "url": "https://github.com/kwonzweig"
+  },
+  "homepage": "https://github.com/kwonzweig/ai-slop-prevention",
+  "repository": "https://github.com/kwonzweig/ai-slop-prevention",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "review",
+    "ui",
+    "quality"
+  ]
+}
