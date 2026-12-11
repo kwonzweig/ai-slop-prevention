@@ -1,16 +1,17 @@
 ---
 name: ai-slop-prevention
 license: MIT
-description: 'Use when building a product or feature; when building, modifying, or reviewing UI, including work based on supplied examples; when reviewing other deliverables; and before showing or handing off a document, message, prompt, spec, game content, data model, or code. Triggers include unlabeled fields, off-target content, redundant explanations, stack choices based on familiarity, or work built to look finished and reported as done.'
+description: 'Use before researching a question, finding alternatives, comparing, ranking or recommending options, and when revising those answers. Also use when building products or features, creating, modifying or reviewing UI including work from supplied examples, reviewing deliverables, or handing off documents, messages, prompts, specs, game content, data models or code.'
 ---
 
 # AI slop prevention
 
-Read the reference for the medium you are producing. Each one ends with a check to run before the work is shown.
+Read the reference for the work at hand. For research, open [references/research.md](references/research.md) before the first search and revisit it when the user corrects the result.
 When building, modifying, or reviewing UI, read and apply [references/ui.md](references/ui.md) before making design or implementation decisions.
 
 | Deliverable | Read |
 | --- | --- |
+| Research findings, alternatives, comparisons, rankings and recommendations | [references/research.md](references/research.md) |
 | A screen, card, list, form, caption, button, empty state, or prototype | [references/ui.md](references/ui.md) |
 | Prose a person reads: document, message, spec, template or report format, commit, release note, in-game text | [references/prose.md](references/prose.md) |
 | A data model, schema, API, or code structure | [references/code.md](references/code.md) |
