@@ -10,6 +10,26 @@ Rules for anything a person operates or scans: a screen, a card, a caption, a li
 - Compare the rendered result and main task flows with the example, and fix gaps in polish or usability.
 - The user's requirements take precedence over this document's defaults from the first request; do not make the user repeat them.
 
+### The reference was opened, but its user experience is missing
+
+An agent opens the supplied reference and then works on the part that is easy to
+produce, often more records, copy, or assets. It leaves out the reference's
+controls, destinations, and ways of showing information. The result looks fuller,
+but a person still cannot do the tasks the reference was meant to demonstrate.
+
+First caught in a game that put nearly everything on one play screen. Content
+grew while players still had no working paths to upgrades, skills, or options.
+Resource types and amounts appeared as undifferentiated text even though the
+reference games showed how players could distinguish them at a glance.
+
+Run the relevant task in the reference and in the result, starting where a
+person starts. Compare the control, where it leads, what the person can do there,
+and how they read the information or see the outcome. Record the corresponding
+behavior, any deliberate differences authorized by the user, and gaps or parts
+you could not verify. Borrow the pattern that serves the task. A different
+layout or representation can meet the same need, and unrelated features or
+assets do not belong in the work.
+
 ### Default web app references
 
 When no example is supplied, use the references below as the baseline for web apps; for other UI, inspect comparable real products.
