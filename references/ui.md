@@ -30,6 +30,22 @@ you could not verify. Borrow the pattern that serves the task. A different
 layout or representation can meet the same need, and unrelated features or
 assets do not belong in the work.
 
+### Asked for a better screen, answered with text
+
+Asked to improve how a screen looks or is organized, an agent adds plain text: a
+labeled value per row, a line naming each level, links to other pages. Text is
+the cheapest thing to produce, and each line can be checked off because the
+value shows and the link opens. The agent then reports the UI as improved. The
+person opens the screen and sees the page they complained about with more words
+on it. They point at the problem again in more detail, and get more text and
+the same report. What they asked for is carried by layout, grouping, size,
+position, color and components, and none of those changed. After a few rounds
+they cannot tell what the work was and stop believing reports about a screen.
+
+First caught in an editor whose owner asked for a board like a named forum and
+a screen hierarchy readable at a glance. Two days of changes came back as rows
+of labeled values and text links, each reported as an improvement.
+
 ### Default web app references
 
 When no example is supplied, use the references below as the baseline for web apps; for other UI, inspect comparable real products.
@@ -132,3 +148,4 @@ Read it as a stranger who knows the domain but not this app.
 10. Confirm, destructive, selected, and status each have their color, checked against the reference.
 11. No text or control group floats outside a visible container.
 12. Name the user task that each field, status, and download supports.
+13. For a request about how the screen looks or is organized, compare a capture from before the change with one from after. If only text and links differ, the request is still open, and the report says so.
