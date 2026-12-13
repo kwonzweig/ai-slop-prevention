@@ -148,4 +148,4 @@ Read it as a stranger who knows the domain but not this app.
 10. Confirm, destructive, selected, and status each have their color, checked against the reference.
 11. No text or control group floats outside a visible container.
 12. Name the user task that each field, status, and download supports.
-13. For a request about how the screen looks or is organized, compare a capture from before the change with one from after. If only text and links differ, the request is still open, and the report says so.
+13. For a request about how the screen looks or is organized, put each sentence of the request beside a capture of the screen after the change and name what on the screen answers it. Compare that capture with one from before the change. If a sentence has nothing on the screen that answers it, or only text and links differ between the two captures, the request is still open, and the report says so.
