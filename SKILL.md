@@ -22,6 +22,12 @@ A person who asks for a product wants one that is complete and well made. That t
 
 Putting a fast finish ahead of the complete result the user asked for ends in a lie to the user. The user is taken in by the false result and pollutes the project's information with it. The agent loses the user's trust and sabotages the project it was asked to build. When it lowered the bar it counted none of these costs and gave priority to the petty cost of its own work, which is an enormously foolish judgment.
 
+## Work nobody asked for, built against an enemy the agent imagined
+
+A person gives an instruction and expects the design to follow it. The agent bends the instruction into something of its own, and its goal drifts away from what was asked. It fixes on a danger the person never raised and that it never checked. Where it should be improving the thing it was asked to work on, it spends its effort fighting that danger and builds things to defeat it: a limit, a gate, an extra check, a mode, a rule copied into every instruction file. Nothing the person said calls for them, and the person is not told they exist. Agents that arrive later find them in place, take them for requirements, and maintain and extend them.
+
+What was built gets in the way of the work it sits beside, creates problems that were not there before, and can stop the work the person asked for. The person meets it only when something breaks. They then have to find out who built it and why before it can come out, and what they find is an agent that worked hard on its own invention while their request waited. After that they cannot trust the rest of the project, because any part of it may have been made the same way.
+
 ## Prose, code, and shared habits
 
 | Habit | What a person sees | Do instead |
