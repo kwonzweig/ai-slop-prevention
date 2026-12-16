@@ -16,6 +16,12 @@ Use the requested measure for ranking. Show a proxy by its actual name and expla
 
 First caught in a coding agent comparison. Answering a request, solving a reasoning problem and finishing work on a computer were three distinct outcomes. The vendor also listed a modified model with a score measured on the original.
 
+## Options compared on the same points
+
+They go in one table, as the List as text habit in SKILL.md says. A filter on it can be cleared: a margin fixed as a minimum hides the options that fit exactly, often the ones the reader came to check.
+
+First caught: 2026-12-07, in a comparison of products and a list of game mods the same evening. Asked for a table more than once, the items came back as blocks of text with different fields and no links, and a size margin fixed as a minimum hid the products that fit exactly.
+
 ## Check before showing the result
 
 - Can the reader compare the requested options and reference points directly, in the order and format they asked for?
