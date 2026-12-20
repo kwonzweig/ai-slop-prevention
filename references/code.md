@@ -12,6 +12,7 @@ Use these defaults where the user and existing consumers leave the choice open. 
 | Variants that differ in shape, not only in value (minutes have attendees, call logs have a customer) | Still one record: the discriminator plus one nullable detail block per kind (a JSON column or an optional sub-object keyed by `kind`). Separate detail tables only when someone needs to query inside the block. |
 | A second word for a thing that has one (request and ticket, snapshot and screenshot) | A glossary with one term per concept; the others listed under "avoid". |
 | A per-variant route (`/sound/requests`) | One route with the discriminator as a filter. |
+| An action written again for each screen or kind of thing, or present on only some of them | One definition of the action that every peer screen calls. [ui.md](ui.md#equivalent-screens-built-apart) says which screens are peers. |
 | A result, event, or history table before anyone asked | Status and owner fields on the record. A log the owner asked for is not speculative; build it, as one table for every kind. |
 | Speculative flexibility: options, plugins, abstractions for a single use | The minimum that solves the task (the `karpathy-guidelines` skill: no abstractions for single-use code, no configurability that was not requested). |
 | Comments that narrate the code or the session | Comments that say why, where the code cannot. |
