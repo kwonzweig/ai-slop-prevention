@@ -4,6 +4,8 @@ In code, a copied concept multiplies parts: one concept gets a second schema, ty
 
 ## One concept, one owner
 
+Use these defaults where the user and existing consumers leave the choice open. Fixing a part doesn't show it's needed. Before moving data or callers, show what the user gains that using the existing representation differently would not give.
+
 | Habit | Do instead |
 | --- | --- |
 | A new type or table per variant (`CharacterRequest`, `SoundRequest`) | One record with a discriminator field (`tab`, `kind`). Single Table Inheritance (Fowler); one Canonical Data Model for every consumer (Hohpe and Woolf). |
@@ -26,19 +28,20 @@ First caught: a shared web app template, 2026-11-09. Express (about 3K skill ins
 
 ## When the brief asks for the habit
 
-A brief that says "model each one properly with its own table and endpoints" is asking for the outcome, not the table count. Deliver the one-record design and state in one line what the per-variant version would cost (repeated handlers, a fourth endpoint for the mixed list, three audit shapes). If the owner then repeats the request, build it their way; the decision is theirs once they have seen both. Never follow the habit silently, and never refuse silently.
+Honor a design the user specified. State any material cost in one line. If a previous agent chose separate endpoints, check which consumers rely on them.
 
 Values the brief leaves open (enum members, which id a field holds) are stated as assumptions in the reply, not asked as questions, when the owner is in a hurry.
 
 ## The rule of three, applied before it is too late
 
-Before adding a type, table, interface, document, or term, answer in one line: can the existing one express this with a new value or a nullable field? If yes, do that. If two definitions share most of their fields, merge them and keep the difference as a field. Keeping them apart is a decision the owner records, not a default.
+Reuse an existing definition where it fits. Extend it with a value or field if needed. Before merging similar definitions already in use, check their meanings, consumers and migration costs.
 
 ## Check before the change is shown
 
-1. Every concept in the change has exactly one record, type, and name.
-2. Every variant is a value, not a type.
+1. Each concept has a clear owner.
+2. Separate representations serve a verified need.
 3. Nothing was added for a case nobody raised.
-4. A reader of the diff can name what each new line is for.
-5. Every stack or library choice shows the numbers `find-tools` ranks by, for the pick and for the default it displaced.
-6. No choice was made inside a layer that skill demand has left.
+4. Trace a representative operation for redundant work, even when the output is correct.
+5. A reader of the diff can name what each new line is for.
+6. Every stack or library choice shows the numbers `find-tools` ranks by, for the pick and for the default it displaced.
+7. No choice was made inside a layer that skill demand has left.

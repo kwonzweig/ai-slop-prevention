@@ -1,7 +1,7 @@
 ---
 name: ai-slop-prevention
 license: MIT
-description: 'Use before researching a question, finding alternatives, comparing, ranking or recommending options, and when revising those answers. Also use when building products or features, creating, modifying or reviewing UI including work from supplied examples, reviewing deliverables, or handing off documents, messages, prompts, specs, game content, data models or code.'
+description: 'Use before research, finding alternatives, comparing, ranking or recommending options, and when revising those answers. Also use when designing or building products, features or workflows, creating, modifying or reviewing UI including work from supplied examples, assigning work, reviewing deliverables, or handing off documents, messages, prompts, specs, game content, data models or code.'
 ---
 
 # AI slop prevention
@@ -22,11 +22,17 @@ A person who asks for a product wants one that is complete and well made. That t
 
 Putting a fast finish ahead of the complete result the user asked for ends in a lie to the user. The user is taken in by the false result and pollutes the project's information with it. The agent loses the user's trust and sabotages the project it was asked to build. When it lowered the bar it counted none of these costs and gave priority to the petty cost of its own work, which is an enormously foolish judgment.
 
-## Work nobody asked for, built against an enemy the agent imagined
+## Work nobody asked for, passed on as a requirement
 
-A person gives an instruction and expects the design to follow it. The agent bends the instruction into something of its own, and its goal drifts away from what was asked. It fixes on a danger the person never raised and that it never checked. Where it should be improving the thing it was asked to work on, it spends its effort fighting that danger and builds things to defeat it: a limit, a gate, an extra check, a mode, a rule copied into every instruction file. Nothing the person said calls for them, and the person is not told they exist. Agents that arrive later find them in place, take them for requirements, and maintain and extend them.
+An agent bends the user's instruction and drifts from the goal. While the requested work waits, it builds a limit, gate or mode against a danger the user never raised and the agent never checked. It may even copy the rule into every instruction file. Or it adds a familiar step where a built-in option already works. Nobody tells the user. Reviewers approve a working example. The next agent maintains and extends the method as a requirement. When it blocks the work, the user has to trace it back and loses trust in the rest.
 
-What was built gets in the way of the work it sits beside, creates problems that were not there before, and can stop the work the person asked for. The person meets it only when something breaks. They then have to find out who built it and why before it can come out, and what they find is an agent that worked hard on its own invention while their request waited. After that they cannot trust the rest of the project, because any part of it may have been made the same way.
+Start with the user's words. Check the existing setup and its built-in options. Whoever adds, replaces or keeps a part must show which requested outcome or verified constraint would fail without it. A small test, observation or documented limit can settle this. Meet the whole request with the least work for the user, including switching and upkeep.
+
+Review the result against the request with a valid case that challenges the author's assumption. Trace repeated work and side effects. Would it still work without that part? Flag both needless work and missing behavior.
+
+Check live dependencies. Remove redundant work in scope, including instructions that would bring it back. If a live component's purpose remains unclear, report what you checked and leave it running without extending it.
+
+In assignments and handoffs, distinguish user requirements and verified dependencies from choices. Explain consequential choices. Approval of a result alone doesn't make its method mandatory.
 
 ## Prose, code, and shared habits
 
@@ -40,7 +46,7 @@ What was built gets in the way of the work it sits beside, creates problems that
 
 ## What this skill owns, and what it points to
 
-The medium references own this skill's rules. For related work, use these skills when installed:
+The references add guidance for each medium. For related work, use these skills when installed:
 
 | Slice | Skill |
 | --- | --- |
@@ -53,8 +59,10 @@ The medium references own this skill's rules. For related work, use these skills
 
 ## Adding a habit
 
-A habit enters this skill when the owner of a deliverable names it, or when a with-skill test shows agents producing it. Write it at the scope the owner described, with the background they gave. An agent asked to record a habit erases that and keeps only the case where it was caught, with a solution forced to fit that case. The entry then says something else and ends up causing more odd behavior. Where an entry targets only one narrow case, fix it.
+A habit belongs here when the owner names it or agents exhibit it with this skill. Agents erase the owner's background and force a solution to fit the incident where they spotted it. That changes the rule and causes mistakes elsewhere. Restore the owner's scope and context.
 
-There are two kinds of entry. One gives only the habit, the context it arises in and its cost. It is enough, and works better, where an agent who understands these can act to fit the situation. The other also says what to do instead. It belongs only where a specific solution is necessary, for example because every deliverable has to do it the same way or because the solution is hard to come up with.
+When the owner requests an evaluation, keep to the agreed size. Give fresh sessions the same tasks with each version. Test a step both where it's redundant and where it's essential. Compare deliverables and handoffs. Report ties and regressions.
 
-The entry records what a person sees and, in the medium's reference file, the first place it was caught. The table above covers prose, code, and shared habits only. The engine or product skill that was being built does not get the rule; it points here. Push, then refresh wherever the skill is installed (company skill sources, local skill folders).
+Describe the habit, its context and its cost. Let agents adapt when that is enough. Prescribe a remedy only when necessary, for instance when consistency matters across deliverables or the solution is hard to find.
+
+Record what a person sees and where it first happened in the medium's reference file. The table above covers prose, code and shared habits. Engine and product skills point here. Push, then refresh installed copies in company skill sources and local folders.
