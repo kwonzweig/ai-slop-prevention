@@ -52,6 +52,60 @@ When no example is supplied, use the references below as the baseline for web ap
 
 - [Paperclip](https://github.com/paperclipai/paperclip): the default reference for data-model organization, interface structure, and interaction flows. Reuse and adapt these to the app's purpose, and refine cosmetic choices with the user through iteration.
 
+## Which screens there are
+
+Agents get the set of screens wrong in two opposite ways: they pack different
+tasks onto one screen, and they build the same task differently on each screen.
+To tell the two apart, ask what the person is doing. A different task or state
+gets a place of its own. The same task on another thing works the same way there.
+
+### Different tasks or states packed onto one screen
+
+Asked for several scenes, steps or modes, an agent draws one screen that holds a
+bit of each. That costs less than building every state and the way from one to
+the next, and a single capture seems to cover the whole request. A state that was
+never built goes unnoticed because nothing opens it by itself. The person can't
+open, review or change one state alone, and can't tell which state they are in or
+what the next click will do.
+
+First caught in a game whose opening comic and portrait dialogue were merged into
+one screen, with no dialogue screen a person could open by itself.
+
+Give tasks or states their own screen or view when the person's goal, the
+controls or the way forward differs, or when the person comes back to one without
+the other. Keep things together when the person reads one through the other,
+compares them, or switches between them all day: a chart and its legend, a list
+beside its detail on a wide screen, an expert's console. Splitting those costs the
+person as much as packing does.
+
+Name the tasks and states in the request, then open each one in the result the
+way a person would reach it.
+
+### Equivalent screens built apart
+
+An agent adds an action to the screen it was shown and stops, or builds each
+screen as its own job. Screens where a person does the same job then disagree.
+The character list can send a request, while the character's detail page, the
+quest list and the resource list can't, or they send it through another form to
+another place. Each screen passes when reviewed alone, so nobody sees the gap. A
+person who learned the action in one place can't tell whether it is missing,
+hidden or not allowed in the next, and every later fix has to be repeated on each
+screen.
+
+When a request names an action or a screen, find its peers: the list and the
+detail of the same thing, the other kinds of thing handled the same way, and
+every other place the same record appears. Put the peers in rows and their
+actions in columns, and fill each cell from the running product: whether the
+action is there, what it is called, and where the request ends up. Peers share
+one name, one control and one path for the same action. Fix the peers the request
+covers and tell the user about the others.
+
+A peer may differ when the person's task, their permission or the state of the
+thing differs, as with a read-only archive or a list that leaves editing to the
+detail. Name that reason. Looking alike isn't enough to make two screens peers,
+and a shared component that needs a new option for every screen shows that they
+aren't. [code.md](code.md) covers when to merge the code.
+
 ## One field, one label, one line
 
 A record field is shown as a label followed by its value, on its own line or in its own cell. Fields of different kinds are never chained into one string with middle dots, pipes, slashes, or spaces.
@@ -149,3 +203,5 @@ Read it as a stranger who knows the domain but not this app.
 11. No text or control group floats outside a visible container.
 12. Name the user task that each field, status, and download supports.
 13. For a request about how the screen looks or is organized, put each sentence of the request beside a capture of the screen after the change and name what on the screen answers it. Compare that capture with one from before the change. If a sentence has nothing on the screen that answers it, or only text and links differ between the two captures, the request is still open, and the report says so.
+14. Open every task and state the request names on its own, the way a person would reach it.
+15. Compare each action across the screens that are peers. A missing or different one has a reason in the person's task, permission or the thing's state.
