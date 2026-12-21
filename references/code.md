@@ -1,6 +1,6 @@
 # Data models and code
 
-In code, a copied concept multiplies parts: one concept gets a second schema, type, name, or endpoint, and the copies drift apart. The literature calls the data form **schema proliferation** (InfoQ, 2026) and **near-identical object types** (Palantir Ontology guidelines); the fix in both is one canonical representation per concept, with one distinguishing property for the variants.
+Copies of a concept drift apart. Prefer one model with a property that distinguishes its variants. Otherwise each new variant can miss behavior its peers already share.
 
 ## One concept, one owner
 
@@ -39,7 +39,7 @@ Reuse an existing definition where it fits. Extend it with a value or field if n
 
 ## Check before the change is shown
 
-1. Each concept has a clear owner.
+1. Where variants share behavior, try one more through the model. Does it inherit that behavior without copying code? Keep genuinely different rules separate.
 2. Separate representations serve a verified need.
 3. Nothing was added for a case nobody raised.
 4. Trace a representative operation for redundant work, even when the output is correct.
