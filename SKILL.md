@@ -14,7 +14,7 @@ When building, modifying, or reviewing UI, read and apply [references/ui.md](ref
 | Research findings, alternatives, comparisons, rankings and recommendations | [references/research.md](references/research.md) |
 | A screen, card, list, form, caption, button, empty state, or prototype | [references/ui.md](references/ui.md) |
 | Prose a person reads: document, message, spec, template or report format, commit, release note, in-game text | [references/prose.md](references/prose.md) |
-| A data model, schema, API, or code structure | [references/code.md](references/code.md) |
+| A data model, schema, API, or code structure, including behavior shared across variants | [references/code.md](references/code.md) |
 
 ## Work built to a lowered bar and reported as done
 
@@ -38,6 +38,7 @@ In assignments and handoffs, distinguish user requirements and verified dependen
 
 | Habit | What a person sees | Do instead |
 | --- | --- | --- |
+| Duplicated behavior | The same action works differently or disappears on a peer. Even identical results drift when a fix reaches only one implementation. | Identify the shared rule before dividing the work. Check which peers actually use it. See [code.md](references/code.md#one-concept-one-owner) and [ui.md](references/ui.md#equivalent-screens-built-apart). |
 | Field mash | Fields of different kinds chained with dots, pipes, or spaces; a template or report format with no list of its fields | One field per labeled line or cell. A template or report format opens with its fields and their types. See [prose.md](references/prose.md). |
 | List as text | Items that share fields, such as options, products or tasks, given as paragraphs or bullets whose fields change from one item to the next, often with no link to each item; asked again for a table, they come back in another layout | One table by default: a row per item, the same columns in every row, one value per cell, and a link to each item that has one. See [research.md](references/research.md). |
 | Off-target entries | A result that answers a question carries things that do not meet it, often with a note that says so: a catalog snapshot listed as "no source list here" in a reply about where the sources are | The result holds every entry that meets the question, and only those. The rest of the investigation stays in the notes. See prose.md. |
