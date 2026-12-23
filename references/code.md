@@ -1,10 +1,14 @@
 # Data models and code
 
-Copies of a concept drift apart. Prefer one model with a property that distinguishes its variants. Otherwise each new variant can miss behavior its peers already share.
+An agent builds the examples one at a time. Two share a template, a third gets its own code, and a fourth disappears from tests that start with the template's callers. Each example can pass alone. The user discovers the split when the same operation gives different results or a fix reaches only some of them.
 
 ## One concept, one owner
 
-Use these defaults where the user and existing consumers leave the choice open. Fixing a part doesn't show it's needed. Before moving data or callers, show what the user gains that using the existing representation differently would not give.
+Find the peers in the requirements or source model. At each level, ask what must change together. Put that behavior in one place and pass in the differences as data. A shared name or wrapper can still hide a separate implementation per item.
+
+First seen in a game where gathering wood and stone went through different controls and storage rules. Making planks consumes materials, so it needs a separate production rule. All three still share how a balance is displayed.
+
+Use these defaults where the user and existing consumers leave the choice open. Before moving data or callers, show the benefit over using the existing representation.
 
 | Habit | Do instead |
 | --- | --- |
@@ -33,13 +37,13 @@ Honor a design the user specified. State any material cost in one line. If a pre
 
 Values the brief leaves open (enum members, which id a field holds) are stated as assumptions in the reply, not asked as questions, when the owner is in a hurry.
 
-## The rule of three, applied before it is too late
+## Reusing a definition
 
 Reuse an existing definition where it fits. Extend it with a value or field if needed. Before merging similar definitions already in use, check their meanings, consumers and migration costs.
 
 ## Check before the change is shown
 
-1. Where variants share behavior, try one more through the model. Does it inherit that behavior without copying code? Keep genuinely different rules separate.
+1. Trace the same operation across peers, including any outside the shared path. Try another valid variant through the model. Does it inherit the behavior without copying code? Check that a genuinely different rule still works.
 2. Separate representations serve a verified need.
 3. Nothing was added for a case nobody raised.
 4. Trace a representative operation for redundant work, even when the output is correct.
