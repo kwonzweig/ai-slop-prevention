@@ -203,5 +203,5 @@ Read it as a stranger who knows the domain but not this app.
 11. No text or control group floats outside a visible container.
 12. Name the user task that each field, status, and download supports.
 13. For a request about how the screen looks or is organized, put each sentence of the request beside a capture of the screen after the change and name what on the screen answers it. Compare that capture with one from before the change. If a sentence has nothing on the screen that answers it, or only text and links differ between the two captures, the request is still open, and the report says so.
-14. Open every task and state the request names on its own, the way a person would reach it.
+14. Open each requested task and state as a user would. Where users leave and return, verify which drafts and selections persist or reset for each user.
 15. Compare each action across the screens that are peers. A missing or different one has a reason in the person's task, permission or the thing's state.
