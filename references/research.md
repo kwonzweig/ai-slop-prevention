@@ -10,9 +10,9 @@ When asked for alternatives, search by the job and the reason for switching, inc
 
 ## Passing off easy finds as good work
 
-An agent stops at the first usable search results. It leaves stronger work unexamined and presents weak examples alongside excellent ones as if they were interchangeable. The user pays for the search and still has to do the judging. Even an accurate summary can sabotage the decision this way.
+An agent stops at the first usable search results. It leaves stronger work unexamined and presents weak examples alongside excellent ones as if they were interchangeable. The agent points to search logs, drafts or passing tests as proof of work. The user has spent time and money and still has to weed out poor material and repeat the request. This sabotages the work regardless of intent.
 
-Before searching, decide what would make a source or example excellent for this particular request. Use the user's own standards and any examples they rate highly. Define the differences you can check. An original recording can establish timing, while a short edit may hide what happened between shots.
+Before searching, decide what would make a source or example excellent for this particular request. Use the user's own standards and any examples they rate highly. Define the differences you can check. For a technique, check whether the example succeeds because of that technique. For evidence, check how directly it answers the question and how well the method supports the claim.
 
 Actively look for stronger candidates beyond the first results. Trace excerpts and summaries to the originals. Compare plausible candidates on the same relevant qualities and check what the strongest one does better. Search rank, popularity and ease of access are poor substitutes for that comparison.
 
