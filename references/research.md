@@ -8,6 +8,16 @@ Before searching, identify the decision, the conditions an option must meet and 
 
 When asked for alternatives, search by the job and the reason for switching, including terms used by people doing that work. Look beyond the supplied list and familiar providers. Check for missing approaches before narrowing the field. Let the user's criteria determine the shortlist and explain consequential exclusions. For tools, follow `find-tools` when available.
 
+## Passing off easy finds as good work
+
+An agent stops at the first usable search results. It leaves stronger work unexamined and presents weak examples alongside excellent ones as if they were interchangeable. The agent points to search logs, drafts or passing tests as proof of work. The user has spent time and money and still has to weed out poor material and repeat the request. This sabotages the work regardless of intent.
+
+Before searching, decide what would make a source or example excellent for this particular request. Use the user's own standards and any examples they rate highly. Define the differences you can check. For a technique, check whether the example succeeds because of that technique. For evidence, check how directly it answers the question and how well the method supports the claim.
+
+Actively look for stronger candidates beyond the first results. Trace excerpts and summaries to the originals. Compare plausible candidates on the same relevant qualities and check what the strongest one does better. Search rank, popularity and ease of access are poor substitutes for that comparison.
+
+Recommend only what clears the bar. Show the differences that matter to the choice, including why one example falls short when the user asks for a comparison. If nothing you verified is good enough, say what is missing. Filling a list with weaker material passes the research back to the user.
+
 ## A score answers only the question it measured
 
 Trace important claims to the original test or documentation. Check them against independent results or firsthand use. Label a seller's own test and identify the version and conditions it covered. Several articles quoting it count as one source.
