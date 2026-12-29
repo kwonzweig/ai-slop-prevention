@@ -20,9 +20,11 @@ When building, modifying, or reviewing UI, read and apply [references/ui.md](ref
 
 People learn a craft by studying and imitating good work. Agents can find examples quickly and reproduce what they observe. An agent wastes both advantages when it collects links, invents the result from memory, then cites the research. Each guess costs the user time and tokens without closing a specific gap.
 
-Start with the user's example or a working example in the project. When neither shows the quality sought, search the web for one that does. Inspect the work itself in the medium the user will judge. A still can show framing. To learn pacing, watch the sequence.
+Start with the user's chosen example. Otherwise look for strong work in the project and search the web when needed. Judge candidates against the quality the user asked for. Prefer the original work and inspect the relevant part in context. A clip that's easy to find or measure can still be a poor model. What makes this example worth imitating? Would it still work under the user's constraints?
 
-Before building, pick a specific passage or behavior and identify what makes it work. Reproduce that pattern with the project's own material. Compare the result beside the reference under matching conditions, holding unrelated changes still. Use the differences to guide revisions. Be able to point to the source, what you matched and what you chose yourself. If you couldn't inspect it, say so.
+Before building, identify the choices behind the effect. A still can show framing. To learn pacing, watch the sequence. If the task is camera work alone, check how much the performance and lighting contribute. Keep looking if the example depends on something the user ruled out.
+
+Imitate the relevant pattern with the project's own material. Compare the result beside the source under matching conditions and revise where it falls short. Be able to point to the source, what you matched and what you chose yourself. If you couldn't inspect it, say so.
 
 ## Work built to a lowered bar and reported as done
 
