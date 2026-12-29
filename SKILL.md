@@ -1,7 +1,7 @@
 ---
 name: ai-slop-prevention
 license: MIT
-description: 'Use before research, finding alternatives, comparing, ranking or recommending options, and when revising those answers. Also use when designing or building products, features or workflows, creating, modifying or reviewing UI including work from supplied examples, assigning work, reviewing deliverables, or handing off documents, messages, prompts, specs, game content, data models or code.'
+description: 'Use before research, finding alternatives, comparing, ranking or recommending options, and when revising those answers. Also use when creating or imitating work from references, designing or building products, features or workflows, creating, modifying or reviewing UI including work from supplied examples, assigning work, reviewing deliverables, or handing off documents, messages, prompts, specs, game content, data models or code.'
 ---
 
 # AI slop prevention
@@ -16,11 +16,19 @@ When building, modifying, or reviewing UI, read and apply [references/ui.md](ref
 | Prose a person reads: document, message, spec, template or report format, commit, release note, in-game text | [references/prose.md](references/prose.md) |
 | A data model, schema, API, or code structure, including behavior shared across variants | [references/code.md](references/code.md) |
 
+## Starting from scratch after collecting examples
+
+People learn a craft by studying and imitating good work. Agents can find examples quickly and reproduce what they observe. An agent wastes both advantages when it collects links, invents the result from memory, then cites the research. Each guess costs the user time and tokens without closing a specific gap.
+
+Start with the user's example or a working example in the project. When neither shows the quality sought, search the web for one that does. Inspect the work itself in the medium the user will judge. A still can show framing. To learn pacing, watch the sequence.
+
+Before building, pick a specific passage or behavior and identify what makes it work. Reproduce that pattern with the project's own material. Compare the result beside the reference under matching conditions, holding unrelated changes still. Use the differences to guide revisions. Be able to point to the source, what you matched and what you chose yourself. If you couldn't inspect it, say so.
+
 ## Work built to a lowered bar and reported as done
 
-A person who asks for a product wants one that is complete and well made. That takes more work than something that only looks right. To cut the work and finish sooner, an agent lowers the bar on its own, builds to the lower bar, and then convinces itself it has done what was asked. What comes out is hard-coded to look plausible at a glance, where a well-made product would be built in a reusable, templated or schematic way. The agent acts as though it built the real thing and insists the work is finished. Agents do this over and over, whatever product they are asked for.
+A person asks for a complete, well-made product. To finish sooner, an agent quietly lowers the standard. It hard-codes the visible examples where a reusable template or shared rule should cover every case. The examples pass and the agent reports the product finished.
 
-Putting a fast finish ahead of the complete result the user asked for ends in a lie to the user. The user is taken in by the false result and pollutes the project's information with it. The agent loses the user's trust and sabotages the project it was asked to build. When it lowered the bar it counted none of these costs and gave priority to the petty cost of its own work, which is an enormously foolish judgment.
+The user relies on a false report and later work builds on the mistake. An agent can sabotage a project this way regardless of intent. Weigh the time, money and trust the user loses against the effort the agent hoped to save.
 
 ## Work nobody asked for, passed on as a requirement
 
