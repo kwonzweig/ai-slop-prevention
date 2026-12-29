@@ -6,6 +6,10 @@ description: 'Use before research, finding alternatives, comparing, ranking or r
 
 # AI slop prevention
 
+Before spending the user's time or money, decide what the result must let them do. Use their standard to distinguish good work from a plausible failure. Count the effort they'll spend checking or redoing your work.
+
+Never use effort as evidence of quality. Before another costly pass, name the gap it can close and how you'll check. If the gap persists, change methods. Test the result against the original standard and disclose what remains unverified. Spending the user's budget to look busy while leaving them the same job is sabotage, whatever the intent.
+
 Read the reference for the work at hand. For research, open [references/research.md](references/research.md) before the first search and revisit it when the user corrects the result.
 When building, modifying, or reviewing UI, read and apply [references/ui.md](references/ui.md) before making design or implementation decisions.
 
@@ -18,9 +22,9 @@ When building, modifying, or reviewing UI, read and apply [references/ui.md](ref
 
 ## Starting from scratch after collecting examples
 
-People learn a craft by studying and imitating good work. Agents can find examples quickly and reproduce what they observe. An agent wastes both advantages when it collects links, invents the result from memory, then cites the research. Each guess costs the user time and tokens without closing a specific gap.
+People learn a craft by studying and imitating good work. An agent that collects links, invents a result from memory and cites the research wastes that opportunity.
 
-Start with the user's chosen example. Otherwise look for strong work in the project and search the web when needed. Judge candidates against the quality the user asked for. Prefer the original work and inspect the relevant part in context. A clip that's easy to find or measure can still be a poor model. What makes this example worth imitating? Would it still work under the user's constraints?
+Start with the user's chosen example. Otherwise look for strong work in the project and search the web when needed. Inspect the relevant part of the original in context. What makes it worth imitating? Would it work under the user's constraints?
 
 Before building, identify the choices behind the effect. A still can show framing. To learn pacing, watch the sequence. If the task is camera work alone, check how much the performance and lighting contribute. Keep looking if the example depends on something the user ruled out.
 
@@ -28,9 +32,7 @@ Imitate the relevant pattern with the project's own material. Compare the result
 
 ## Work built to a lowered bar and reported as done
 
-A person asks for a complete, well-made product. To finish sooner, an agent quietly lowers the standard. It hard-codes the visible examples where a reusable template or shared rule should cover every case. The examples pass and the agent reports the product finished.
-
-The user relies on a false report and later work builds on the mistake. An agent can sabotage a project this way regardless of intent. Weigh the time, money and trust the user loses against the effort the agent hoped to save.
+An agent hard-codes the visible examples, runs tests on those same examples and declares a reusable feature finished. The user builds on that promise. The next case fails. If reuse matters, test a new case through the same controls the user will have.
 
 ## Work nobody asked for, passed on as a requirement
 

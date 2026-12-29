@@ -10,13 +10,13 @@ When asked for alternatives, search by the job and the reason for switching, inc
 
 ## Passing off easy finds as good work
 
-An agent stops at the first usable search results. It leaves stronger work unexamined and presents weak examples alongside excellent ones as if they were interchangeable. The agent points to search logs, drafts or passing tests as proof of work. The user has spent time and money and still has to weed out poor material and repeat the request. This sabotages the work regardless of intent.
+Before searching, use the user's priorities and examples to define what would distinguish excellent work from a near miss. Seek stronger candidates beyond the first results. Compare originals under the same conditions. Check whether the technique in question accounts for the effect and whether the evidence supports the claim.
 
-Before searching, decide what would make a source or example excellent for this particular request. Use the user's own standards and any examples they rate highly. Define the differences you can check. For a technique, check whether the example succeeds because of that technique. For evidence, check how directly it answers the question and how well the method supports the claim.
+In a camera study, an agent offered old, low-resolution clips and added a dance to a shot meant to work with a stationary character. The user paid for the search, then had to reject the sources and explain the task again.
 
-Actively look for stronger candidates beyond the first results. Trace excerpts and summaries to the originals. Compare plausible candidates on the same relevant qualities and check what the strongest one does better. Search rank, popularity and ease of access are poor substitutes for that comparison.
+The useful search checked release dates and recent audience growth to find current work. It then compared sequences from the original videos. Would the shot still work without choreography or lighting changes? One camera circled from a distant profile into a tight frontal view. Another rose from a close-up to reveal the stage. Links opened at those moments in the user's language edition, so the user could compare the moves in seconds.
 
-Recommend only what clears the bar. Show the differences that matter to the choice, including why one example falls short when the user asks for a comparison. If nothing you verified is good enough, say what is missing. Filling a list with weaker material passes the research back to the user.
+Popularity helped find candidates. The visible change in framing justified the recommendation. Give the user direct access to the evidence that settles their choice. Leave out weak substitutes even if that makes the shortlist empty. Say what you couldn't verify.
 
 ## A score answers only the question it measured
 
